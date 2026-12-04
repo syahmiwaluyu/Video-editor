@@ -1,0 +1,11 @@
+1
+00:00:01,130 --> 00:00:03,300
+Helo, selamat pagi.
+
+2
+00:00:03,540 --> 00:00:05,800
+Nama saya Syahmi.
+
+3
+00:00:05,940 --> 00:00:07,700
+Gembira berjumpa dengan anda.
