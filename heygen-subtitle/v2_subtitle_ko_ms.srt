@@ -1,0 +1,29 @@
+1
+00:00:01,140 --> 00:00:02,800
+안녕하세요, 여러분!
+Helo, semua!
+
+2
+00:00:03,010 --> 00:00:04,850
+다시 만나서 반가워요.
+Gembira berjumpa lagi.
+
+3
+00:00:05,110 --> 00:00:07,300
+오늘 날씨가 정말 추워요.
+Cuaca hari ini sangat sejuk.
+
+4
+00:00:07,590 --> 00:00:11,000
+여러분 모두 건강하게 잘 지내고 있기를 바라요.
+Saya harap anda semua sihat dan baik-baik sahaja.
+
+5
+00:00:11,230 --> 00:00:13,650
+여러분이 있는 곳의 날씨는 어때요?
+Bagaimana cuaca di tempat anda?
+
+6
+00:00:13,940 --> 00:00:16,300
+추워요, 아니면 더워요?
+Sejuk atau panas?

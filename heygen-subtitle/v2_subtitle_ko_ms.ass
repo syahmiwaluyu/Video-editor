@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SUB,WenQuanYi Zen Hei,40,&H00FFFFFF,&H00FFFFFF,&H60000000,&H60000000,1,0,0,0,100,100,0,0,3,8,0,2,40,40,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.14,0:00:02.80,SUB,,0,0,0,,안녕하세요, 여러분!\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Helo, semua!
+Dialogue: 0,0:00:03.01,0:00:04.85,SUB,,0,0,0,,다시 만나서 반가워요.\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Gembira berjumpa lagi.
+Dialogue: 0,0:00:05.11,0:00:07.30,SUB,,0,0,0,,오늘 날씨가 정말 추워요.\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Cuaca hari ini sangat sejuk.
+Dialogue: 0,0:00:07.59,0:00:11.00,SUB,,0,0,0,,여러분 모두 건강하게\N잘 지내고 있기를 바라요.\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Saya harap anda semua sihat\Ndan baik-baik sahaja.
+Dialogue: 0,0:00:11.23,0:00:13.65,SUB,,0,0,0,,여러분이 있는 곳의\N날씨는 어때요?\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Bagaimana cuaca di tempat anda?
+Dialogue: 0,0:00:13.94,0:00:16.30,SUB,,0,0,0,,추워요, 아니면 더워요?\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Sejuk atau panas?
