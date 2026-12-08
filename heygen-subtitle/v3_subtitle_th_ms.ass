@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SUB,Loma,54,&H00FFFFFF,&H00FFFFFF,&H60000000,&H60000000,1,0,0,0,100,100,0,0,3,8,0,2,40,40,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.19,0:00:02.20,SUB,,0,0,0,,สวัสดีทุกคน\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Helo, semua!
+Dialogue: 0,0:00:02.43,0:00:03.75,SUB,,0,0,0,,มาเรียนมวยไทยกันเถอะ\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Mari belajar Muay Thai!
+Dialogue: 0,0:00:04.11,0:00:07.30,SUB,,0,0,0,,ผมจะสอนพวกคุณฝึก\Nศิลปะการต่อสู้มวยไทย\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Saya akan ajar anda berlatih\Nseni mempertahankan diri Muay Thai.
+Dialogue: 0,0:00:07.59,0:00:09.75,SUB,,0,0,0,,พวกคุณจะเก่งเหมือนผมแน่นอน\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Anda pasti akan hebat seperti saya.
+Dialogue: 0,0:00:10.37,0:00:11.90,SUB,,0,0,0,,มาเลยทุกคน\N{\fnDejaVu Sans\fs30\c&H00E1FF&}Ayuh, semua!
